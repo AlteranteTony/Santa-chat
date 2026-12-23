@@ -2,7 +2,7 @@ def santa_chat():
     print("Santa claus : HO HO HO! Merry Christmas! remember to type'bye' in chat to leave the chat")
 
     while True:
-        user_input = input( "user:").lower()
+        user_input = input( "user:").strip().lower()
 
 
         if user_input == "bye" or user_input=="goodbye" or user_input== "leave" :
@@ -15,7 +15,7 @@ def santa_chat():
             print("Busy as a reign deer! all these wishes take time to fulfill")
         elif "naughty" in user_input or "nice" in user_input:
             print("i have to check the list . It looks like you have been nice this year.")
-        elif "gift" in user_input or "presents" in user_input or "wish" in user_input or "want" in user_input or "can i have":
+        elif "gift" in user_input or "presents" in user_input or "wish" in user_input or "want" in user_input or "can i have" in user_input:
             print("Tell me your wish and i'll make it happen but remember to be nice")
         elif "elf" in user_input or "workshop" in user_input or "north pole's workshop" in user_input:
             print("The elfves are working hard, the toy shop is humming wrapping paper everywhere")
