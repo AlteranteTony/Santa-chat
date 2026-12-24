@@ -1,0 +1,50 @@
+
+.chat-container{
+    background-color: rgb(84, 238, 104);
+    width: 400px;
+    padding :20px;
+    border-radius: 10px;
+
+}
+body{
+    color:rgb(255, 63, 63);
+    font-family:'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+
+}
+
+h1{
+    font-weight: bold;
+}
+
+#chat-box{
+    background: rgb(84, 238, 104);
+    height: 350px;
+    padding: 20px;
+    overflow-y: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+
+}
+
+.input-area{
+    display: flex;
+    gap: 10px;
+
+}
+
+input{
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+body{
+    background-image: url(backgroundcahtbot.png);
+}

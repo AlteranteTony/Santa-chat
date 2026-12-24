@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div>
+        <a href="/index2">Santas's art</a>
+    </div>
+    <div>
+        <h1>Santa chat</h1>
+        <p>chat with Santa claus</p>
+        <div id="chat-box">
+            <p>Santa HO HO HO! MERRY CHRISTMAS!</p>
+        </div>
+        <div class="input-area">
+          <input type="text" id="message" placeholder="Talk to Santa...">
+            <button onclick="sendMessage()">Send</button>  
+        </div>
+    </div>
+
+
+    <script>
+           async function sendMessage() {
+
+            const input = document.getElementById("message");
+            const chatBox = document.getElementById("chat-box");
+
+            const message = input.value.trim();
+
+            if (!message) return;
+
+            const userText = document.createElement("p");
+            userText.textContent = "You: " + message;
+            chatBox.appendChild(userText);
+
+            input.value = "";
+
+            const result = await fetch("/chat", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({message: message})
+            });
+
+            const data = await result.json();
+
+            const santaText = document.createElement("p");
+            santaText.textContent = data.response;
+            chatBox.appendChild(santaText);
+
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+    </script>
+</body>
+</html>

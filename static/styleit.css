@@ -1,0 +1,23 @@
+.topic{
+    background-color: rgb(241, 241, 59);
+    border-radius: 4px;
+    padding: 5px;
+    text-align: center;
+    font-size: 30px;
+    border-color: rgb(209, 209, 207);
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.topic:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+
+.bottom-message{
+    text-align: center;
+    background-color: rgb(67, 252, 67);
+    border-radius: 3px;
+    border-color: black;
+    font-weight: bold;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+}
