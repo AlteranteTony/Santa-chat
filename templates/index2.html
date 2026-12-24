@@ -8,13 +8,30 @@
 </head>
 <body>
     <nav>
-    <a href="/index">Home</a>
+    <a href="/">Home</a>
     </nav>
 
     <div class="topic">
     <h1>Santa's gallery</h1>
     <p>Submit drawn images to :   and santa will save them in his gallery</p>
     </div>
+<div class="gallery-box">
+    <div class="gallery">
+        <img src="{{ url_for('static', filename='images/sampleart.png') }}">
+        <h2> Submitted By: alternatetony</h2>
+
+    </div>
+
+    <div class="gallery">
+        <img src="{{ url_for('static', filename='images/sampleart1.png') }}">
+        <h2> Submitted BY: alternatetony</h2>
+    </div>
+
+    <div class="gallery">
+        <img src="{{ url_for('static', filename='images/sampleart2.png') }}">
+        <h2> Submitted By: alternate tony</h2>
+    </div>
+</div>
     <footer class="bottom-message">
         <h1>i hope you have a good time talking to Santa</h1>
         <p>made with &#10084; by alternatetony</p>

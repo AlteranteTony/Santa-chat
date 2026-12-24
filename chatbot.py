@@ -34,6 +34,8 @@ def santa_chat(user_input):
             return " Santa claus: HO HO HO! Older than the tallest mountain ranges"
         elif "when are you comming" in user_input or "when will you come" in user_input:
             return "Santa claus: Almost ready! will be there soon thanks to  my lovely reindeers"
+        elif "HO" in user_input:
+            return "Santa claus: Ho HO HO! indeed"
         else:
             return "Santa claus: HO HO HO! The wind in the chimneys muffled that try, are you asking about gifts , reindeer, or cookies"
         

@@ -48,3 +48,18 @@ input{
 body{
     background-image: url(backgroundcahtbot.png);
 }
+
+.topic{
+    background-color: rgb(241, 241, 59);
+    border-radius: 4px;
+    padding: 5px;
+    text-align: center;
+    font-size: 30px;
+    border-color: rgb(209, 209, 207);
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+}
+
+.topic:hover{
+    transform: translateY(-4px) scale(1.08);
+}
