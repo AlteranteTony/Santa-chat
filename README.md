@@ -9,7 +9,7 @@ live at https://santa-chat-ag1c.vercel.app/
 - click on the link
 - you will se an chat like window chat there
 - on the left side you will  see a big Santa's gallery button click it to view Santa's gallery
-- to upload images to Santa's gallery upload images too the google docs link.
+- to upload images to Santa's gallery upload images too the google froms link. (https://tinyurl.com/4p8zkfje)
 
   # Tech stack
   - python
