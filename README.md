@@ -3,7 +3,7 @@ so it's a website from which you can talk to Santa chatbot and upload your hand 
 live at https://santa-chat-ag1c.vercel.app/
 
 # images
-
+![imagealt](https://github.com/AlteranteTony/Santa-chat/blob/af82eb39e55eae06bcd40c8b06ea20570e75702c/SS/santachatwebss.png)
 
 # how to use
 - click on the link
