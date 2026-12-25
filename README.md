@@ -11,7 +11,7 @@ live at https://santa-chat-ag1c.vercel.app/
 - on the left side you will  see a big Santa's gallery button click it to view Santa's gallery
 - to upload images to Santa's gallery upload images too the google docs link.
 
-  #Tech stack
+  # Tech stack
   - python
   - css
   - html
