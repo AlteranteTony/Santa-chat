@@ -14,7 +14,7 @@ this is an on going project with room for upgrades to the bot and they css(i kno
 - click on the link
 - you will se an chat like window chat there
 - on the left side you will  see a big Santa's gallery button click it to view Santa's gallery
-- to upload images to Santa's gallery upload images too the google froms link. (https://tinyurl.com/4p8zkfje)
+- to upload images to Santa's gallery upload images too the google froms link. (https://tinyurl.com/4p8zkfje) (not automatic it's manual )
 
 # getting started
 ## dependencies ( only if you wanna modify the project)
